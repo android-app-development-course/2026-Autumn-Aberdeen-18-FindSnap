@@ -106,6 +106,3 @@ $env:JAVA_HOME = "E:\android\jbr"
 - `1970s Mister Minit duplicate key...jpg` — R. Henrik Nilsson，CC BY 4.0
 - `Laptop computer.jpeg` — KK IN HK，CC BY-SA 4.0
 
-## AI 辅助说明
-
-第三阶段的 Android 实现、测试脚本、汇报 PPT、演示视频、英文 SDD 与中文个人报告，由本人提出需求与验收范围，并使用 AI 编程助手辅助完成；所有功能、本地测试数据、截图与演示均在本机可复现。Testin 报告由本人实际提交任务取得，AI 助手仅从公开链接和官方导出工作簿转录真实数字。真实用户反馈由参与同学本人提交，原始 CSV 由本人提供给 AI 后仅做忠实统计与原文引用；只保留真实低分/不确定、不预填不虚构、不声称未经实施的改进。提交前请按课程要求如实声明 AI 使用范围。
